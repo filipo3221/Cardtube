@@ -4,8 +4,8 @@ A video player for the M5Stack Cardputer ADV. Download videos over Wi-Fi or add 
 
 ![output](https://github.com/user-attachments/assets/7f8f8ea5-b21c-4171-a995-a934dd9eebc2)
 
-## What's new in 3.0
-Audio downloads, seeking, volume control, resume, a progress bar and better sync. See [the full update notes](UPDATE_3.0.md).
+## What's new in 1.4
+Audio downloads, seeking, volume control, resume, a progress bar and better sync. See [the full update notes](UPDATE_1.4.md).
 
 ## Features
 - MJPEG video with synced WAV audio
