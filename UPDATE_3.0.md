@@ -19,5 +19,5 @@
 - Long online lists are no longer cut off
 - Exiting the download screen with `` ` `` now works
 
-## Upgrading from 2.0
+## Upgrading from 1.3
 Delete any half-downloaded videos from your SD card and download them again. The first time you play a video, CardTube shows "Preparing..." while it builds the index.
