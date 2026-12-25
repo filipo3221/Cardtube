@@ -1,4 +1,4 @@
-# CardTube 3.0
+# CardTube 1.4
 
 ## New
 - Online downloads now fetch the matching audio too
